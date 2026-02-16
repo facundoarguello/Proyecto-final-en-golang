@@ -1,0 +1,18 @@
+# Ejecutables
+final.exe
+*.exe
+
+# Binarios de Go
+/bin/
+*.test
+
+# Base de datos local / SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
